@@ -1,22 +1,18 @@
 
-# My Learning Log
-
-## Day 1 – Git and GitHub
+## Day 5 – 21 December 2026
 
 ### What I learned
-- Created my first AI project folder.
-- Learned how to create Python and Markdown files.
-- Learned Git commands: init, add, commit, push.
-- Uploaded my project to GitHub.
+- Completed Lecture 3 of the AI Fluency course.
+- Continued exploring AI fluency and developing my understanding of working with AI.
+- Made progress in my AI learning journey.
+- Learn the 4d framework and primary ways to engage with AI
 
 ### What confused me
-- Understanding the difference between Git and GitHub.
-- Understanding remote repositories.
-- Resolving a README.md merge conflict.
+- I need more practical experience applying the concepts I learned.
 
-### What I will do next
-- Practice Git commands.
-- Learn how to update my GitHub repository.
+### Next step
+- Continue the AI Fluency course and practice the concepts.
+
 
 ## 5 Key Ideas
 - AI Fluency means using AI effectively, efficiently, ethically, and safely.
