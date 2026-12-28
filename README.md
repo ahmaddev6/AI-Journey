@@ -12,3 +12,9 @@ Practice python programming
 Learn machine learning concepts
 Build AI projects
 Track my progress of learning
+
+# What is AI
+Artificial intelligence is a type of computer science that enable computers or machine to work or think like human
+
+# what is machine learning
+Machine learning is a type of AI that learn patterns from data to make prediction and decision classify information is called machine learning
