@@ -27,7 +27,7 @@
 **Platform:** Elements of AI  
 **Status:** Completed ✅
 
-# What I learned:
+# What I learned from element of AI(Introduction to AI course):
 - Understand the basic concept and definition of Artificial Intelligence.
 - Learned how AI works and how it is used in real-world applications.
 - Explored different areas and capabilities of AI.

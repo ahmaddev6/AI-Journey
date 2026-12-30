@@ -18,3 +18,9 @@ Artificial intelligence is a type of computer science that enable computers or m
 
 # what is machine learning
 Machine learning is a type of AI that learn patterns from data to make prediction and decision classify information is called machine learning
+
+# What I learned from element of AI(Introduction to AI course):
+- Understand the basic concept and definition of Artificial Intelligence.
+- Learned how AI works and how it is used in real-world applications.
+- Explored different areas and capabilities of AI.
+- Understood the importance and impact of AI in our daily lives.
