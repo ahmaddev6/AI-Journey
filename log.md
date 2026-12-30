@@ -38,3 +38,8 @@ Well, If I look at the industry we see those type of practical ecample that we s
 According to my thinking AI is something that enable computers to think like human.
 We are making AI or implementing AI to making our work Automatically or easy.
 There is one thing will be that is human thinking level mean How big you can think then AI tools or model will work for you
+
+# After completing Chapter 1(Introduction to AI) you should be able to:
+Explain autonomy and adaptivity as key concepts for explaining AI
+Distinguish between realistic and unrealistic AI (science fiction vs. real life)
+Express the basic philosophical problems related to AI including the implications of the Turing test and Chinese room thought experiment
